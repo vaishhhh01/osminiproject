@@ -1,0 +1,16 @@
+# Native build artifacts
+*.exe
+*.out
+*.o
+*.obj
+pagesim
+code
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Locally generated document-review files
+tmp/
